@@ -6,10 +6,11 @@
 <!-- badges: start -->
 
 [![CRAN Version](https://www.r-pkg.org/badges/version/printify?color=green)](https://cran.r-project.org/package=printify)
-[![DEVELOPMENT Version](https://img.shields.io/badge/GitHub-1.0.3-blue.svg)](https://github.com/s3rdia/printify)
-[![CRAN checks](https://badges.cranchecks.info/summary/printify.svg)](https://cran.r-project.org/web/checks/check_results_printify.html)
+[![r-universe](https://s3rdia.r-universe.dev/badges/printify)](https://s3rdia.r-universe.dev/printify)
+[![DEVELOPMENT Version](https://img.shields.io/badge/GitHub-1.0.4-blue.svg)](https://github.com/s3rdia/printify)
 [![qol_blog](https://img.shields.io/badge/qol-Blog-036f30)](https://s3rdia.github.io/qol_blog/)
 [![status](https://tinyverse.netlify.app/badge/printify?v=2)](https://CRAN.R-project.org/package=printify)
+
 <!-- badges: end -->
 
 Custom Formatted Console Messages With Timing Support
