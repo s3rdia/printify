@@ -33,8 +33,6 @@ Useful links:
 
 - <https://s3rdia.github.io/printify/>
 
-- <https://deepwiki.com/s3rdia/printify>
-
 - <https://s3rdia.github.io/qol_blog/>
 
 ## Author

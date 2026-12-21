@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">printify</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.0.3</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.0.4</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -32,7 +32,24 @@
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="1.0.3" id="printify-103">printify 1.0.3<a class="anchor" aria-label="anchor" href="#printify-103"></a></h2>
+<h2 class="pkg-version" data-toc-text="1.0.4" id="printify-104">printify 1.0.4<a class="anchor" aria-label="anchor" href="#printify-104"></a></h2>
+<div class="section level4">
+<h4 id="fixed-1-0-4">Fixed<a class="anchor" aria-label="anchor" href="#fixed-1-0-4"></a></h4>
+<ul><li>
+<code><a href="../reference/messages.html">print_step()</a></code>: Multi line messages are now reduced to one liners to make sure they won’t be displayed twice. (21.12.2026)</li>
+</ul></div>
+<div class="section level4">
+<h4 id="optimization-1-0-4">Optimization<a class="anchor" aria-label="anchor" href="#optimization-1-0-4"></a></h4>
+<ul><li>Plain text messages without bracket placeholders now skip the formatting/substitution work, message token handling no longer recomputes the call stack, and suppression checks are lighter. This reduces overhead and memory allocation when many messages are produced. (21.12.2026)</li>
+</ul></div>
+<div class="section level4">
+<h4 id="additionally-1-0-4">Additionally<a class="anchor" aria-label="anchor" href="#additionally-1-0-4"></a></h4>
+<ul><li>
+<code>README</code>, <code>DESCRIPTION</code>: Removed <code>DeepWiki</code> link because it caused false positives in CRAN checks lately. (21.12.2026)</li>
+</ul></div>
+</div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="1.0.3" id="printify-103">printify 1.0.3<a class="anchor" aria-label="anchor" href="#printify-103"></a></h2><p class="text-muted">CRAN release: 2026-07-14</p>
 <div class="section level4">
 <h4 id="fixed-1-0-3">Fixed<a class="anchor" aria-label="anchor" href="#fixed-1-0-3"></a></h4>
 <ul><li>
